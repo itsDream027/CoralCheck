@@ -1,0 +1,18 @@
+# A basic render.yaml for a Static Site deployment
+# This file tells Render how to build and deploy your project.
+
+# Define the services to be deployed.
+services:
+  # The type of service. For a simple website, it's 'static site'.
+  - type: static
+    # A unique name for your service.
+    name: line-mini-app
+    # The command to run before deploying. Since this is a simple static site,
+    # we don't need a build step, so we can use a no-op command.
+    buildCommand: "echo 'No build step required'"
+    # The directory where the final static files are located.
+    # In this case, our files are in the root directory.
+    publishDirectory: "./"
+    # A custom domain name if you have one.
+    # customDomains:
+    #  - your-domain.com
